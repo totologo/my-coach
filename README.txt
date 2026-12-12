@@ -1,4 +1,0 @@
-My Coach — nouvelle version web iPhone
-Ouvre index.html pour tester. Pour installer comme PWA, héberge le dossier sur HTTPS puis ouvre-le dans Safari > Partager > Sur l'écran d'accueil.
-Fonctions : tableau de bord, séances et exercices personnalisés avec images, suivi nutritionnel et recherche Open Food Facts, choix cru/cuit, calcul des macros selon la quantité, agenda, profil, mémo, album photo et coach de démonstration.
-Les données sont stockées localement dans le navigateur. Les photos et images peuvent occuper de l'espace. La recherche alimentaire nécessite Internet et repose sur les fiches communautaires Open Food Facts : vérifie les étiquettes. Le choix cru/cuit décrit l'état pesé mais ne convertit pas une fiche crue en valeurs cuites. Le coach IA connecté et la synchronisation entre appareils ne sont pas activés.
