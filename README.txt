@@ -1,20 +1,4 @@
-# My Coach — version web iPhone
-
-## Tester
-Ouvre `index.html` dans un navigateur pour un aperçu local. Pour l'installer comme application web (PWA), héberge le dossier sur un site HTTPS, puis ouvre son adresse dans Safari sur iPhone > bouton Partager > Sur l'écran d'accueil.
-
-## Fonctionnalités présentes
-- Tableau de bord et macros quotidiennes
-- Création de séances et sélection d'exercices
-- Charges, séries, répétitions et chronomètre de récupération
-- Journal alimentaire avec saisie des macros
-- Agenda mensuel
-- Profil et estimation calorique
-- Coach de démonstration basé sur les données locales
-- Stockage local dans le navigateur
-- Manifest et service worker pour installation PWA / cache de base
-
-## À savoir
-Le coach IA connecté et la recherche Internet en temps réel ne sont pas encore branchés. Pour les activer de façon sûre, il faudra un petit backend HTTPS avec une clé API conservée côté serveur (jamais dans le JavaScript public). Les données restent locales à ce stade. Pas de base alimentaire, scan code-barres, Apple Santé ni synchronisation iCloud pour l'instant.
-
-Les calculs nutritionnels sont des estimations générales, non des prescriptions médicales. Le code est un prototype à tester avant une utilisation régulière.
+My Coach — nouvelle version web iPhone
+Ouvre index.html pour tester. Pour installer comme PWA, héberge le dossier sur HTTPS puis ouvre-le dans Safari > Partager > Sur l'écran d'accueil.
+Fonctions : tableau de bord, séances et exercices personnalisés avec images, suivi nutritionnel et recherche Open Food Facts, choix cru/cuit, calcul des macros selon la quantité, agenda, profil, mémo, album photo et coach de démonstration.
+Les données sont stockées localement dans le navigateur. Les photos et images peuvent occuper de l'espace. La recherche alimentaire nécessite Internet et repose sur les fiches communautaires Open Food Facts : vérifie les étiquettes. Le choix cru/cuit décrit l'état pesé mais ne convertit pas une fiche crue en valeurs cuites. Le coach IA connecté et la synchronisation entre appareils ne sont pas activés.
