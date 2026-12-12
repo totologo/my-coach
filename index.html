@@ -107,7 +107,7 @@ textarea{width:100%;min-height:110px;background:#101010;border:1px solid #444;bo
 </div>
 
 <div id="exerciseModal" class="hidden" style="position:fixed;inset:0;background:#000d;z-index:25;overflow:auto;padding:22px"><div class="card" style="max-width:520px;margin:30px auto"><div class="row"><h3>Créer un exercice</h3><button class="btn secondary small" onclick="closeModal('exerciseModal')">Fermer</button></div><label>Titre</label><input id="customExName" placeholder="Ex. Développé incliné machine"><label>Groupe musculaire</label><input id="customExMuscle" placeholder="Ex. Pectoraux"><label>Image du mouvement</label><input id="customExImage" type="file" accept="image/*"><button class="btn full" onclick="addCustomExercise()">Enregistrer l'exercice</button></div></div>
-<div id="foodModal class="hidden" style="position:fixed;inset:0;background:#000b;z-index:20;overflow:auto;padding:22px">
+<div id="foodModal" class="hidden" style="position:fixed;inset:0;background:#000b;z-index:20;overflow:auto;padding:22px">
  <div class="card" style="max-width:520px;margin:30px auto">
   <div class="row"><h3>Ajouter un aliment</h3><button class="btn secondary small" onclick="closeModal('foodModal')">Fermer</button></div>
   <label>Rechercher un aliment (Open Food Facts)</label><div class="row"><input id="foodSearch" placeholder="Ex. pâtes, riz, poulet..." style="margin:5px 0"><button class="btn small" onclick="searchFood()">Rechercher</button></div><div id="foodResults"></div>
